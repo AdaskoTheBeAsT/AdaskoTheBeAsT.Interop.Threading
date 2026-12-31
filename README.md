@@ -1,5 +1,13 @@
 # 🧵 AdaskoTheBeAsT.Interop.Threading
 
+> [!WARNING]
+> **This repository is obsolete and no longer maintained.**
+>
+> All ongoing development has been consolidated into the unified monorepo:
+> **[https://github.com/AdaskoTheBeAsT/AdaskoTheBeAsT.Interop](https://github.com/AdaskoTheBeAsT/AdaskoTheBeAsT.Interop)**
+>
+> The `AdaskoTheBeAsT.Interop.Threading` NuGet package continues to be published under the same package ID, assembly name, and public namespace from `AdaskoTheBeAsT.Interop` starting with `6.0.0`. Please file all new issues, discussions, and pull requests there.
+
 > 🪟 A friendly Windows threading toolbox for STA/COM work, named mutexes, and task timeouts. Less plumbing. More app code.
 
 [![NuGet](https://img.shields.io/nuget/v/AdaskoTheBeAsT.Interop.Threading.svg?logo=nuget)](https://www.nuget.org/packages/AdaskoTheBeAsT.Interop.Threading/)
